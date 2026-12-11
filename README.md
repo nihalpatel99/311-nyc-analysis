@@ -75,7 +75,6 @@ These CSVs are merged in Power Query (Left Outer join):
 |---|---|---|
 | `problem_category_mapping.csv` | `Problem` | `Problem Category` (8 groups: Quality of life, Housing & buildings, Infrastructure, Sanitation, …) |
 | `location_type_mapping.csv` | `Location Type` | `Location Group` (98 raw types → 11 groups) |
-| `resolution_closure_type_mapping.csv` | `Resolution Description` | `Closure Type` (Action taken, No problem found, Duplicate, No access, Incomplete info, Referred, No resources, Handed off) |
 
 After each merge, replace null with "Other" or "Not recorded", so new values in later extracts still show up.
 
