@@ -1,0 +1,98 @@
+Location Type,Location Group
+Cafeteria - College/University,Bars & restaurants
+Catering Service,Bars & restaurants
+Club/Bar/Restaurant,Bars & restaurants
+Food Cart Vendor,Bars & restaurants
+Food Establishment or Vendor,Bars & restaurants
+Mobile Food Vendor,Bars & restaurants
+Restaurant,Bars & restaurants
+Restaurant/Bar/Deli/Bakery,Bars & restaurants
+Building/Construction Site,Construction & vacant lots
+Lot,Construction & vacant lots
+Parking Lot or Garage,Construction & vacant lots
+Vacant Building,Construction & vacant lots
+Vacant Lot,Construction & vacant lots
+Other,Other
+Other (Explain Below),Other
+Other (explain in Complaint Details),Other
+Unknown,Other
+Park,Parks & recreation
+Park/Playground,Parks & recreation
+Petting Zoo/Animal Exhibit,Parks & recreation
+Pier,Parks & recreation
+Pool,Parks & recreation
+Public Garden,Parks & recreation
+Spa Pool,Parks & recreation
+Day Care or Nursery,Public & institutional
+Government Building,Public & institutional
+Hospital,Public & institutional
+House of Worship,Public & institutional
+Public School,Public & institutional
+School,Public & institutional
+Soup Kitchen,Public & institutional
+1-2 Family Dwelling,Residential
+1-2 Family Mixed Use Building,Residential
+1-3 Family Dwelling,Residential
+3+ Family Apartment Building,Residential
+3+ Family Apt. Building,Residential
+3+ Family Mixed Use Building,Residential
+Above Address,Residential
+Apartment,Residential
+Common Area,Residential
+Hallway,Residential
+House and Store,Residential
+Lobby,Residential
+Loft Building - Common Areas,Residential
+Private House,Residential
+Private Property,Residential
+Private Residence,Residential
+RESIDENTIAL BUILDING,Residential
+Residence,Residential
+Residential,Residential
+Residential Building,Residential
+Residential Building/House,Residential
+Residential Property,Residential
+Roof,Residential
+Single Room Occupancy (SRO),Residential
+Stairwell,Residential
+Yard,Residential
+Catch Basin or Sewer,Sewers & utilities
+Catch Basin/Sewer,Sewers & utilities
+Plant,Sewers & utilities
+Sewer,Sewers & utilities
+Waterway,Sewers & utilities
+Building (Non-Residential),Stores & businesses
+Business,Stores & businesses
+Comercial,Stores & businesses
+Commercial Building,Stores & businesses
+Commercial Property,Stores & businesses
+Commercial/Mixed Use Building,Stores & businesses
+Groomer,Stores & businesses
+Mixed Use,Stores & businesses
+Office Building,Stores & businesses
+Retail Store,Stores & businesses
+Store/Commercial,Stores & businesses
+Tattoo Parlor,Stores & businesses
+Within Building,Stores & businesses
+Alley,Streets & sidewalks
+Bike Lane,Streets & sidewalks
+Crosswalk,Streets & sidewalks
+Curb,Streets & sidewalks
+Gutter,Streets & sidewalks
+Intersection,Streets & sidewalks
+Public/Unfenced Area,Streets & sidewalks
+Sidewalk,Streets & sidewalks
+Street,Streets & sidewalks
+Street Vendor,Streets & sidewalks
+Street/Curbside,Streets & sidewalks
+Street/Sidewalk,Streets & sidewalks
+Traffic Island or Median,Streets & sidewalks
+Vehicle Lane,Streets & sidewalks
+Airport or Train/Bus Station,Transit & highways
+Bridge,Transit & highways
+Bus Stop Shelter,Transit & highways
+Ferry,Transit & highways
+Highway,Transit & highways
+Subway,Transit & highways
+Taxi,Transit & highways
+Terminal,Transit & highways
